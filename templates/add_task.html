@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add task </title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+    <h2>Add Task</h2>
+    <form action="{{ url_for('add') }}" method='POST'>
+        task_name : <input  type="text" name='task_name' required><br><br>
+
+        status :
+              <select name="status">
+            <option value="0" selected>Pending</option>
+            <option value="1">Completed</option>
+        </select><br><br>
+
+        <button type="submit"> Add task</button>
+       
+    </form>
+    </div> 
+</body>
+</html>

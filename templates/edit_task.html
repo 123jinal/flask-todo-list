@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit task </title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+   <h2>Edit task</h2>
+   <form method="POST">
+    task_name: <input type="text" name="task_name" value="{{ task[1] }}"><br>
+    status : <select name="status">
+            <option value="0" {% if task[2]==0 %}selected{% endif %}>Pending</option><br><br>
+            <option value="1" {% if task[2]==1 %}selected{% endif %}>Completed</option>
+        </select><br><br>
+    <button>Update Task</button> 
+    
+    </div>
+</body>
+</html>
